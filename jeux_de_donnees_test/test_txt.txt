@@ -1,0 +1,2 @@
+ID=1001|NAME=Ali|CITY=Paris|AGE=25
+ID=1002|NAME=Sara|CITY=Lyon|AGE=abc
